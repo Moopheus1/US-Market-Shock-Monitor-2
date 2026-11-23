@@ -1,0 +1,71 @@
+{
+  "es": {
+    "ticker": "ES=F",
+    "current": 7306.0,
+    "previous": 7480.25,
+    "market_time_utc": "2026-12-31T21:59:58Z"
+  },
+  "nq": {
+    "ticker": "NQ=F",
+    "current": 27471.0,
+    "previous": 28184.75,
+    "market_time_utc": "2026-12-31T21:59:57Z"
+  },
+  "ym": {
+    "ticker": "YM=F",
+    "current": 49730.0,
+    "previous": 50840.0,
+    "market_time_utc": "2026-12-31T21:59:58Z"
+  },
+  "rty": {
+    "ticker": "RTY=F",
+    "current": 2629.3,
+    "previous": 2712.0,
+    "market_time_utc": "2026-12-31T21:59:59Z"
+  },
+  "vix_spot": {
+    "ticker": "^VIX",
+    "current": 17.69,
+    "previous": 16.81999969482422,
+    "market_time_utc": "2026-12-31T21:15:01Z"
+  },
+  "tnx": {
+    "ticker": "^TNX",
+    "current": 5.2,
+    "previous": 5.056000232696533,
+    "market_time_utc": "2026-12-31T19:59:54Z"
+  },
+  "dxy_spot": {
+    "ticker": "DX-Y.NYB",
+    "current": 107.447,
+    "previous": 107.0,
+    "market_time_utc": "2026-12-31T23:00:03Z"
+  },
+  "cl": {
+    "ticker": "CL=F",
+    "current": 80.64,
+    "previous": 79.89,
+    "market_time_utc": "2026-12-31T21:59:58Z"
+  },
+  "tnx_est": {
+    "ticker": "ZN=F",
+    "zn_current": 104.7969,
+    "zn_previous": 104.859375,
+    "zn_time_utc": "2026-12-31T21:59:59Z",
+    "tnx_close": 5.2,
+    "estimate": 5.209,
+    "change_bp": 0.9,
+    "bp_per_pct": -15.3
+  },
+  "spy_live": {
+    "price": 723.41,
+    "prev_close": 729.61,
+    "market_time_utc": "2026-12-31T21:00:00Z",
+    "session_date": "2026-12-31",
+    "price_1030": 725.2000122070312
+  },
+  "_lastUpdated": "2027-01-01T12:03:36Z",
+  "_failedSymbols": [],
+  "_snapSgtDate": "2027-01-01",
+  "_snapAt": "2027-01-01T12:03:36Z"
+}
