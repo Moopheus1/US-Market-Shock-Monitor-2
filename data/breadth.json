@@ -1,0 +1,63 @@
+{
+  "method": 2,
+  "symbols": {
+    "SPY": {
+      "label": "S&P 500",
+      "upVolume": 9777976,
+      "downVolume": 6563673,
+      "flatVolume": 314294,
+      "barsUsed": 195,
+      "lastBarTimestamp": 1798134300,
+      "fakeBarsRepaired": 0,
+      "dayVolume": 27997541,
+      "coverage": 0.637,
+      "verified": false
+    },
+    "QQQ": {
+      "label": "NASDAQ 100",
+      "upVolume": 10496826,
+      "downVolume": 6712040,
+      "flatVolume": 63540,
+      "barsUsed": 210,
+      "lastBarTimestamp": 1798135200,
+      "fakeBarsRepaired": 4,
+      "dayVolume": 18437086,
+      "coverage": 1.0,
+      "verified": true
+    },
+    "DIA": {
+      "label": "Dow 30",
+      "upVolume": 428240,
+      "downVolume": 304218,
+      "flatVolume": 33727,
+      "barsUsed": 195,
+      "lastBarTimestamp": 1798134300,
+      "fakeBarsRepaired": 0,
+      "dayVolume": 1342605,
+      "coverage": 0.629,
+      "verified": false
+    },
+    "IWM": {
+      "label": "Russell 2000",
+      "upVolume": 3027632,
+      "downVolume": 2817759,
+      "flatVolume": 378254,
+      "barsUsed": 195,
+      "lastBarTimestamp": 1798134300,
+      "fakeBarsRepaired": 0,
+      "dayVolume": 8416226,
+      "coverage": 0.779,
+      "verified": true
+    }
+  },
+  "totalUpVolume": 13524458,
+  "totalDownVolume": 9529799,
+  "upDownRatio": null,
+  "_lastUpdated": "2026-12-25T18:41:15Z",
+  "_failedSymbols": [],
+  "_unverifiedSymbols": [
+    "SPY",
+    "DIA"
+  ],
+  "_methodology": "Bar-direction proxy (1-min bar volume classified by close vs prior close, first 4 trading hours; fake Yahoo bars repaired and totals checked against real day volume), NOT tick-level aggressor-side (Lee-Ready) volume - that requires paid NBBO quote data."
+}
