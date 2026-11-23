@@ -1,0 +1,20 @@
+{
+  "dxy_spot": {
+    "ticker": "DX-Y.NYB",
+    "current": 106.101,
+    "previous": 106.05000305175781,
+    "market_time_utc": "2026-12-18T11:53:01Z"
+  },
+  "_lastUpdated": "2026-12-18T12:03:04Z",
+  "_failedSymbols": [
+    "ES=F",
+    "NQ=F",
+    "YM=F",
+    "RTY=F",
+    "^VIX",
+    "^TNX",
+    "CL=F"
+  ],
+  "_snapSgtDate": "2026-12-18",
+  "_snapAt": "2026-12-18T12:03:04Z"
+}
