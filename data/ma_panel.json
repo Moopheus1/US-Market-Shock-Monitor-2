@@ -1,0 +1,899 @@
+{
+ "_lastUpdated": "2026-12-12T00:57:47Z",
+ "rows": [
+  {
+   "ticker": "SPY",
+   "price": 705.2899780273438,
+   "bar_date": "2026-12-11",
+   "high": 711.4299926757812,
+   "low": 701.7999877929688,
+   "sma": {
+    "10": 725.71,
+    "20": 725.29,
+    "50": 748.92,
+    "100": 756.0,
+    "200": 735.34
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-10",
+   "low20": 686.75,
+   "king": null,
+   "kings": [
+    null,
+    null
+   ],
+   "rsi_w": 41.4,
+   "rsi_w_prev": 46.4,
+   "is_etf": true
+  },
+  {
+   "ticker": "QQQ",
+   "price": 640.5700073242188,
+   "bar_date": "2026-12-11",
+   "high": 645.280029296875,
+   "low": 631.6749877929688,
+   "sma": {
+    "10": 654.17,
+    "20": 651.37,
+    "50": 688.7,
+    "100": 702.18,
+    "200": 686.11
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-10",
+   "low20": 606.22998046875,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "bounce toward $666, then reject down toward $590 ($570-600)",
+    "kind": "price",
+    "target": 590,
+    "reached_on": null,
+    "label": "$590"
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "bounce toward $666, then reject down toward $590 ($570-600)",
+     "kind": "price",
+     "target": 590,
+     "reached_on": null,
+     "label": "$590"
+    },
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "reject off the 10 and 20 SMAs, next leg lower to around $590 (could tap a bit lower); bottom-building may run to about 15 Dec, then a relief rally into January",
+     "kind": "price",
+     "target": 590,
+     "reached_on": null,
+     "label": "$590"
+    }
+   ],
+   "rsi_w": 41.9,
+   "rsi_w_prev": 44.0,
+   "is_etf": true
+  },
+  {
+   "ticker": "IWM",
+   "price": 263.25,
+   "bar_date": "2026-12-11",
+   "high": 266.3949890136719,
+   "low": 262.3299865722656,
+   "sma": {
+    "10": 272.03,
+    "20": 270.32,
+    "50": 274.97,
+    "100": 283.88,
+    "200": 280.07
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-08",
+   "low20": 256.32000732421875,
+   "king": null,
+   "kings": [
+    null,
+    null
+   ],
+   "rsi_w": 41.5,
+   "rsi_w_prev": 48.1,
+   "is_etf": true
+  },
+  {
+   "ticker": "XSP",
+   "price": 706.6199951171875,
+   "bar_date": "2026-12-11",
+   "high": 712.469970703125,
+   "low": 702.9099731445312,
+   "sma": {
+    "10": 727.04,
+    "20": 726.75,
+    "50": 750.97,
+    "100": 758.05,
+    "200": 737.41
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-11",
+   "low20": 688.27001953125,
+   "king": null,
+   "kings": [
+    null,
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "S&P 500 down to around 6,800 (XSP $680), build a bottom, push back to the 200-day SMA and reject again",
+     "kind": "price",
+     "target": 680,
+     "reached_on": null,
+     "label": "$680"
+    }
+   ],
+   "rsi_w": 41.2,
+   "rsi_w_prev": 46.3,
+   "is_etf": true
+  },
+  {
+   "ticker": "AAPL",
+   "price": 338.6499938964844,
+   "bar_date": "2026-12-11",
+   "high": 342.3525085449219,
+   "low": 338.1700134277344,
+   "sma": {
+    "10": 348.47,
+    "20": 350.36,
+    "50": 345.97,
+    "100": 334.07,
+    "200": 308.96
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-07",
+   "low20": 338.1700134277344,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "break its 20 and 50 SMAs, drop to the 100-day SMA",
+    "kind": "sma",
+    "target": 334.07,
+    "reached_on": null,
+    "label": "100-day SMA"
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "break its 20 and 50 SMAs, drop to the 100-day SMA",
+     "kind": "sma",
+     "target": 334.07,
+     "reached_on": null,
+     "label": "100-day SMA"
+    },
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "lower high, lose its 50/100-day SMA and drop to the 200-day SMA, maybe by 5-10 Dec",
+     "kind": "sma",
+     "target": 308.96,
+     "reached_on": null,
+     "label": "200-day SMA"
+    }
+   ],
+   "rsi_w": 55.0,
+   "rsi_w_prev": 58.5,
+   "is_etf": false
+  },
+  {
+   "ticker": "NVDA",
+   "price": 127.52999877929688,
+   "bar_date": "2026-12-11",
+   "high": 128.9199981689453,
+   "low": 123.87999725341797,
+   "sma": {
+    "10": 139.7,
+    "20": 145.71,
+    "50": 184.84,
+    "100": 201.31,
+    "200": 200.23
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 123.87999725341797,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "slip back under its 10 SMA for another leg lower (no price given)",
+    "kind": "none",
+    "target": null,
+    "reached_on": null
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "slip back under its 10 SMA for another leg lower (no price given)",
+     "kind": "none",
+     "target": null,
+     "reached_on": null
+    },
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "reject off the 10 SMA with the indexes; later the same low, a push to the 200-day SMA, then reject (no price given)",
+     "kind": "none",
+     "target": null,
+     "reached_on": null
+    }
+   ],
+   "rsi_w": 31.1,
+   "rsi_w_prev": 33.3,
+   "is_etf": false
+  },
+  {
+   "ticker": "MSFT",
+   "price": 439.9100036621094,
+   "bar_date": "2026-12-11",
+   "high": 443.25,
+   "low": 435.70098876953125,
+   "sma": {
+    "10": 463.12,
+    "20": 482.09,
+    "50": 511.04,
+    "100": 498.02,
+    "200": 448.63
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 435.70098876953125,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "break its 100 SMA, drop to the 200-day SMA",
+    "kind": "sma",
+    "target": 448.63,
+    "reached_on": "2026-12-04",
+    "label": "200-day SMA"
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "break its 100 SMA, drop to the 200-day SMA",
+     "kind": "sma",
+     "target": 448.63,
+     "reached_on": "2026-12-04",
+     "label": "200-day SMA"
+    },
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "break its 100-day SMA and head to the 200-day SMA (about $445)",
+     "kind": "sma",
+     "target": 448.63,
+     "reached_on": "2026-12-04",
+     "label": "200-day SMA"
+    }
+   ],
+   "rsi_w": 40.8,
+   "rsi_w_prev": 42.7,
+   "is_etf": false
+  },
+  {
+   "ticker": "AMZN",
+   "price": 252.38999938964844,
+   "bar_date": "2026-12-11",
+   "high": 255.89500427246094,
+   "low": 250.60000610351562,
+   "sma": {
+    "10": 257.15,
+    "20": 256.6,
+    "50": 256.49,
+    "100": 256.34,
+    "200": 248.63
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-11",
+   "low20": 235.9600067138672,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "break down through its 200-day SMA",
+    "kind": "sma",
+    "target": 248.63,
+    "reached_on": "2026-11-25",
+    "label": "200-day SMA"
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "break down through its 200-day SMA",
+     "kind": "sma",
+     "target": 248.63,
+     "reached_on": "2026-11-25",
+     "label": "200-day SMA"
+    },
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "200-day SMA won't save it, sell off hard to about $215-200",
+     "kind": "price",
+     "target": 215,
+     "reached_on": null,
+     "label": "$215"
+    }
+   ],
+   "rsi_w": 50.3,
+   "rsi_w_prev": 51.3,
+   "is_etf": false
+  },
+  {
+   "ticker": "GOOGL",
+   "price": 268.8500061035156,
+   "bar_date": "2026-12-11",
+   "high": 269.7200012207031,
+   "low": 262.07000732421875,
+   "sma": {
+    "10": 285.95,
+    "20": 282.44,
+    "50": 305.07,
+    "100": 324.46,
+    "200": 335.03
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-07",
+   "low20": 262.07000732421875,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "reject off the 10 SMA, next leg lower (no price given)",
+    "kind": "none",
+    "target": null,
+    "reached_on": null
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "reject off the 10 SMA, next leg lower (no price given)",
+     "kind": "none",
+     "target": null,
+     "reached_on": null
+    },
+    null
+   ],
+   "rsi_w": 36.4,
+   "rsi_w_prev": 40.0,
+   "is_etf": false
+  },
+  {
+   "ticker": "META",
+   "price": 687.3400268554688,
+   "bar_date": "2026-12-11",
+   "high": 688.0,
+   "low": 660.5300903320312,
+   "sma": {
+    "10": 648.0,
+    "20": 628.33,
+    "50": 654.5,
+    "100": 638.55,
+    "200": 627.43
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-07",
+   "low20": 558.6799926757812,
+   "king": null,
+   "kings": [
+    null,
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "reject at its 100-day SMA and drop to main support around $531",
+     "kind": "price",
+     "target": 531,
+     "reached_on": null,
+     "label": "$531"
+    }
+   ],
+   "rsi_w": 55.4,
+   "rsi_w_prev": 49.3,
+   "is_etf": false
+  },
+  {
+   "ticker": "TSLA",
+   "price": 349.1700134277344,
+   "bar_date": "2026-12-11",
+   "high": 352.94989013671875,
+   "low": 343.6000061035156,
+   "sma": {
+    "10": 387.71,
+    "20": 384.07,
+    "50": 382.03,
+    "100": 364.3,
+    "200": 379.81
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 343.6000061035156,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "break all its SMAs, another leg down (no price given)",
+    "kind": "none",
+    "target": null,
+    "reached_on": null
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "break all its SMAs, another leg down (no price given)",
+     "kind": "none",
+     "target": null,
+     "reached_on": null
+    },
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "break its supports again, down to around $330, maybe $320",
+     "kind": "price",
+     "target": 330,
+     "reached_on": null,
+     "label": "$330"
+    }
+   ],
+   "rsi_w": 46.0,
+   "rsi_w_prev": 55.7,
+   "is_etf": false
+  },
+  {
+   "ticker": "AVGO",
+   "price": 350.79998779296875,
+   "bar_date": "2026-12-11",
+   "high": 353.2200012207031,
+   "low": 329.5,
+   "sma": {
+    "10": 327.99,
+    "20": 326.74,
+    "50": 334.6,
+    "100": 354.28,
+    "200": 367.06
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-11",
+   "low20": 278.0,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "keep selling off with the market (no price given)",
+    "kind": "none",
+    "target": null,
+    "reached_on": null
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "keep selling off with the market (no price given)",
+     "kind": "none",
+     "target": null,
+     "reached_on": null
+    },
+    null
+   ],
+   "rsi_w": 50.6,
+   "rsi_w_prev": 43.8,
+   "is_etf": false
+  },
+  {
+   "ticker": "AMD",
+   "price": 420.2799987792969,
+   "bar_date": "2026-12-11",
+   "high": 424.3999938964844,
+   "low": 402.7099914550781,
+   "sma": {
+    "10": 440.4,
+    "20": 454.34,
+    "50": 511.69,
+    "100": 511.67,
+    "200": 445.81
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 370.3999938964844,
+   "king": null,
+   "kings": [
+    null,
+    null
+   ],
+   "rsi_w": 44.7,
+   "rsi_w_prev": 47.5,
+   "is_etf": false
+  },
+  {
+   "ticker": "MU",
+   "price": 756.75,
+   "bar_date": "2026-12-11",
+   "high": 764.4199829101562,
+   "low": 719.5700073242188,
+   "sma": {
+    "10": 717.86,
+    "20": 698.21,
+    "50": 818.99,
+    "100": 886.67,
+    "200": 792.68
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-10",
+   "low20": 548.1300048828125,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "sharp leg down toward $380",
+    "kind": "price",
+    "target": 380,
+    "reached_on": null,
+    "label": "$380"
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "sharp leg down toward $380",
+     "kind": "price",
+     "target": 380,
+     "reached_on": null,
+     "label": "$380"
+    },
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "no supports left, follows the QQQ chart lower (no price given)",
+     "kind": "none",
+     "target": null,
+     "reached_on": null
+    }
+   ],
+   "rsi_w": 47.3,
+   "rsi_w_prev": 45.7,
+   "is_etf": false
+  },
+  {
+   "ticker": "PLTR",
+   "price": 179.8300018310547,
+   "bar_date": "2026-12-11",
+   "high": 180.9980010986328,
+   "low": 173.11000061035156,
+   "sma": {
+    "10": 180.36,
+    "20": 169.93,
+    "50": 181.1,
+    "100": 174.79,
+    "200": 156.85
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 142.27999877929688,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "reject off the 10 SMA, next leg lower (no price given)",
+    "kind": "none",
+    "target": null,
+    "reached_on": null
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "reject off the 10 SMA, next leg lower (no price given)",
+     "kind": "none",
+     "target": null,
+     "reached_on": null
+    },
+    {
+     "batch": "27nov",
+     "since": "2026-11-30",
+     "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")",
+     "said": "break its 200-day SMA, down to around $125",
+     "kind": "price",
+     "target": 125,
+     "reached_on": null,
+     "label": "$125"
+    }
+   ],
+   "rsi_w": 53.8,
+   "rsi_w_prev": 53.3,
+   "is_etf": false
+  },
+  {
+   "ticker": "INTC",
+   "price": 54.650001525878906,
+   "bar_date": "2026-12-11",
+   "high": 55.220001220703125,
+   "low": 52.900001525878906,
+   "sma": {
+    "10": 58.03,
+    "20": 56.93,
+    "50": 74.28,
+    "100": 87.39,
+    "200": 88.33
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 49.15999984741211,
+   "king": {
+    "batch": "23nov",
+    "since": "2026-11-23",
+    "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+    "said": "reject back down toward $42",
+    "kind": "price",
+    "target": 42,
+    "reached_on": null,
+    "label": "$42"
+   },
+   "kings": [
+    {
+     "batch": "23nov",
+     "since": "2026-11-23",
+     "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")",
+     "said": "reject back down toward $42",
+     "kind": "price",
+     "target": 42,
+     "reached_on": null,
+     "label": "$42"
+    },
+    null
+   ],
+   "rsi_w": 37.4,
+   "rsi_w_prev": 38.7,
+   "is_etf": false
+  },
+  {
+   "ticker": "TSM",
+   "price": 330.9700012207031,
+   "bar_date": "2026-12-11",
+   "high": 332.06988525390625,
+   "low": 321.80999755859375,
+   "sma": {
+    "10": 352.39,
+    "20": 354.88,
+    "50": 397.09,
+    "100": 410.42,
+    "200": 402.46
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 318.4800109863281,
+   "king": null,
+   "kings": [
+    null,
+    null
+   ],
+   "rsi_w": 38.3,
+   "rsi_w_prev": 42.5,
+   "is_etf": false
+  },
+  {
+   "ticker": "SNDK",
+   "price": 85.58999633789062,
+   "bar_date": "2026-12-11",
+   "high": 87.55999755859375,
+   "low": 82.62000274658203,
+   "sma": {
+    "10": 92.22,
+    "20": 91.45,
+    "50": 133.17,
+    "100": 162.68,
+    "200": 161.57
+   },
+   "setup_dates": [],
+   "cross_up_date": "2026-12-11",
+   "low20": 67.0199966430664,
+   "king": null,
+   "kings": [
+    null,
+    null
+   ],
+   "rsi_w": 37.4,
+   "rsi_w_prev": 40.0,
+   "is_etf": false
+  },
+  {
+   "ticker": "WDC",
+   "price": 303.8900146484375,
+   "bar_date": "2026-12-11",
+   "high": 306.7099914550781,
+   "low": 290.1099853515625,
+   "sma": {
+    "10": 314.06,
+    "20": 299.12,
+    "50": 333.98,
+    "100": 401.5,
+    "200": 423.99
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 244.77000427246094,
+   "king": null,
+   "kings": [
+    null,
+    null
+   ],
+   "rsi_w": 42.5,
+   "rsi_w_prev": 43.5,
+   "is_etf": false
+  },
+  {
+   "ticker": "STX",
+   "price": 509.5400085449219,
+   "bar_date": "2026-12-11",
+   "high": 512.7973022460938,
+   "low": 494.0,
+   "sma": {
+    "10": 543.49,
+    "20": 522.27,
+    "50": 606.92,
+    "100": 731.46,
+    "200": 711.03
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 432.0400085449219,
+   "king": null,
+   "kings": [
+    null,
+    null
+   ],
+   "rsi_w": 40.6,
+   "rsi_w_prev": 42.3,
+   "is_etf": false
+  },
+  {
+   "ticker": "SMH",
+   "price": 427.0299987792969,
+   "bar_date": "2026-12-11",
+   "high": 430.0,
+   "low": 413.07000732421875,
+   "sma": {
+    "10": 440.42,
+    "20": 443.48,
+    "50": 506.41,
+    "100": 537.63,
+    "200": 527.15
+   },
+   "setup_dates": [],
+   "cross_up_date": null,
+   "low20": 393.8800048828125,
+   "king": null,
+   "kings": [
+    null,
+    null
+   ],
+   "rsi_w": 38.2,
+   "rsi_w_prev": 39.6,
+   "is_etf": true
+  }
+ ],
+ "failed": [],
+ "king_since": "2026-11-23",
+ "king_batches": [
+  {
+   "id": "23nov",
+   "since": "2026-11-23",
+   "video": "Mon 23 Nov 2026 video (\"QQQ 700 WITH A NVDA RALLY?!\")"
+  },
+  {
+   "id": "27nov",
+   "since": "2026-11-30",
+   "video": "Fri 27 Nov 2026 video (\"A 10% DROP IN QQQ SP500 & NASDAQ NEXT WEEK?\")"
+  }
+ ],
+ "weights": {
+  "SPY": {
+   "source": "State Street SPY holdings file, as of 10-Dec-2026",
+   "complete": true,
+   "w": {
+    "AAPL": 8.18074,
+    "NVDA": 4.989518,
+    "MSFT": 5.38349,
+    "AMZN": 4.02683,
+    "GOOGL": 4.715146000000001,
+    "META": 2.350657,
+    "TSLA": 1.609929,
+    "AVGO": 2.520628,
+    "AMD": 1.092214,
+    "MU": 1.316349,
+    "PLTR": 0.683519,
+    "INTC": 0.434608,
+    "TSM": null,
+    "SNDK": 0.163896,
+    "WDC": 0.175755,
+    "STX": 0.187861,
+    "SMH": null
+   }
+  },
+  "QQQ": {
+   "source": "Yahoo Finance QQQ top-10 holdings (only the 10 largest are published)",
+   "complete": false,
+   "w": {
+    "AAPL": 8.80378,
+    "NVDA": 6.2649205,
+    "MSFT": 6.1648401999999995,
+    "AMZN": 4.75579,
+    "GOOGL": 2.95144,
+    "META": 3.20989,
+    "TSLA": 3.7036800000000003,
+    "AVGO": null,
+    "AMD": 3.2852698,
+    "MU": 3.66849,
+    "PLTR": null,
+    "INTC": null,
+    "TSM": null,
+    "SNDK": null,
+    "WDC": null,
+    "STX": null,
+    "SMH": null
+   }
+  }
+ },
+ "odds": {
+  "SPY": {
+   "since_2001": {
+    "setup_n": 110,
+    "setup_newlow": 0.7181818181818181,
+    "base_n": 1467,
+    "base_newlow": 0.6298568507157464
+   },
+   "since_2015": {
+    "setup_n": 43,
+    "setup_newlow": 0.6511627906976745,
+    "base_n": 603,
+    "base_newlow": 0.5887230514096186
+   }
+  },
+  "QQQ": {
+   "since_2001": {
+    "setup_n": 116,
+    "setup_newlow": 0.6551724137931034,
+    "base_n": 1474,
+    "base_newlow": 0.6329715061058344
+   },
+   "since_2015": {
+    "setup_n": 47,
+    "setup_newlow": 0.5319148936170213,
+    "base_n": 624,
+    "base_newlow": 0.5993589743589743
+   }
+  }
+ },
+ "_weightsDate": "2026-12-12"
+}
