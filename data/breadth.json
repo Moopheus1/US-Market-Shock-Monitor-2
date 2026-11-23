@@ -1,0 +1,42 @@
+{
+  "symbols": {
+    "SPY": {
+      "label": "S&P 500",
+      "upVolume": 98884486,
+      "downVolume": 22916906,
+      "flatVolume": 321817,
+      "barsUsed": 240,
+      "lastBarTimestamp": 1796409000
+    },
+    "QQQ": {
+      "label": "NASDAQ 100",
+      "upVolume": 192108605,
+      "downVolume": 175664725,
+      "flatVolume": 106698,
+      "barsUsed": 240,
+      "lastBarTimestamp": 1796409000
+    },
+    "DIA": {
+      "label": "Dow 30",
+      "upVolume": 366992,
+      "downVolume": 520761,
+      "flatVolume": 4504,
+      "barsUsed": 240,
+      "lastBarTimestamp": 1796409000
+    },
+    "IWM": {
+      "label": "Russell 2000",
+      "upVolume": 4994700,
+      "downVolume": 5370414,
+      "flatVolume": 159456,
+      "barsUsed": 240,
+      "lastBarTimestamp": 1796409000
+    }
+  },
+  "totalUpVolume": 296354783,
+  "totalDownVolume": 204472806,
+  "upDownRatio": 1.449,
+  "_lastUpdated": "2026-12-04T18:44:33Z",
+  "_failedSymbols": [],
+  "_methodology": "Bar-direction proxy (1-min bar volume classified by close vs prior close, first 4 trading hours), NOT tick-level aggressor-side (Lee-Ready) volume - that requires paid NBBO quote data."
+}
