@@ -1,5 +1,5 @@
 {
- "_lastUpdated": "2026-11-28T20:57:31Z",
+ "_lastUpdated": "2026-11-29T03:03:30Z",
  "_source": "SqueezeMetrics DIX.csv + Yahoo ^VIX, ^VIX3M daily closes",
  "forward_start": "2026-10-06",
  "rule": {
@@ -20,8 +20,8 @@
   "stress_flags": 0,
   "vix": 23.809999465942383,
   "vix3m": 23.81999969482422,
-  "gex": 3398586945.569998,
-  "gex_pct_vs_past_year": 0.23809523809523808,
+  "gex": 3261561960.4600015,
+  "gex_pct_vs_past_year": 0.23015873015873015,
   "sp500_close": 7297.49
  },
  "levels": [
