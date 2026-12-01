@@ -1824,14 +1824,14 @@ function rsiCell(r) {
   return '<td>' + v.toFixed(0) + dir + tag + '</td>';
 }
 
-// 1 Dec 2026: make the MA table's scroll box tall enough to show every ticker except the last two,
-// so only one or two rows need scrolling. Recomputed on resize because row heights change with width.
+// 1 Dec 2026: make the MA table's scroll box tall enough to show every ticker except the last three,
+// so only three rows need scrolling (changed from two, 1 Dec 2026). Recomputed on resize because row heights change with width.
 function sizeMATable() {
   const t = document.getElementById('maTable'), w = t && t.parentElement;
   if (!t || !w || !t.offsetHeight) return;
   const tr = t.rows, n = tr.length;
-  if (n < 4) { w.style.maxHeight = 'none'; return; }
-  w.style.maxHeight = (t.offsetHeight - tr[n - 1].offsetHeight - tr[n - 2].offsetHeight + 2) + 'px';
+  if (n < 5) { w.style.maxHeight = 'none'; return; }
+  w.style.maxHeight = (t.offsetHeight - tr[n - 1].offsetHeight - tr[n - 2].offsetHeight - tr[n - 3].offsetHeight + 2) + 'px';
 }
 window.addEventListener('resize', () => { clearTimeout(window._maSz); window._maSz = setTimeout(sizeMATable, 150); });
 
