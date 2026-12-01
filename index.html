@@ -1831,7 +1831,9 @@ function sizeMATable() {
   if (!t || !w || !t.offsetHeight) return;
   const tr = t.rows, n = tr.length;
   if (n < 5) { w.style.maxHeight = 'none'; return; }
-  w.style.maxHeight = (t.offsetHeight - tr[n - 1].offsetHeight - tr[n - 2].offsetHeight - tr[n - 3].offsetHeight + 2) + 'px';
+  const rowsFit = t.offsetHeight - tr[n - 1].offsetHeight - tr[n - 2].offsetHeight - tr[n - 3].offsetHeight + 2;
+  // 1 Dec 2026: never taller than the browser window, so the frozen header row can't scroll off the screen.
+  w.style.maxHeight = Math.max(240, Math.min(rowsFit, window.innerHeight - 60)) + 'px';
 }
 window.addEventListener('resize', () => { clearTimeout(window._maSz); window._maSz = setTimeout(sizeMATable, 150); });
 
