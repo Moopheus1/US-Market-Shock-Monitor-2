@@ -158,10 +158,11 @@
   .ma-sum { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin: 12px 0 4px; }
   .ma-sum div { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; font-size: 13px; }
   .ma-sum strong { font-size: 18px; display: block; }
-  .ma-table-wrap { overflow-x: auto; }
+  .ma-table-wrap { overflow: auto; max-height: 75vh; }  /* 1 Dec 2026: own scroll box so the sticky header stays put while scrolling tickers */
   .ma-table { width: 100%; border-collapse: collapse; font-size: 13px; white-space: nowrap; }
-  .ma-table th { text-align: right; font-weight: 700; color: var(--text-muted); padding: 6px 8px; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--card-bg); }
+  .ma-table th { text-align: right; font-weight: 700; color: var(--text-muted); padding: 6px 8px; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 2; background: var(--card-bg); box-shadow: inset 0 -1px 0 var(--border); }
   .ma-table th:first-child, .ma-table td:first-child { text-align: left; }
+  .ma-table th:last-child, .ma-table td:last-child { text-align: left; }  /* merged setup + targets column */
   .ma-table td { text-align: right; padding: 6px 8px; border-bottom: 1px solid var(--border); }
   .ma-table tr.ma-idx td { font-weight: 700; background: rgba(59,130,246,0.05); }
   .ma-up { color: #15803d; } .ma-dn { color: #b91c1c; }
@@ -1804,11 +1805,14 @@ function kingLine(k, prev, price, tag) {
   return '<div' + tip + '>' + lead + (k.kind === 'sma' ? k.label + ' = ' : '') + '$' + k.target.toFixed(2) + ' <span class="muted">(' + (gap >= 0 ? '$' + gap.toFixed(2) + ' above' : '$' + Math.abs(gap).toFixed(2) + ' below') + ')</span> ' + hit + moved + '</div>';
 }
 
-function kingCell(r, KB) {
+function kingCell(r, KB, setup) {
   // All his videos' targets in ONE column, newest video first.
+  // 1 Dec 2026: "His setup" merged into this column — the setup pill sits on the first line, targets below it.
   const ks = r.kings || [r.king];
   const lines = KB.map((b, i) => kingLine(ks[i], i ? ks[i - 1] : null, r.price, b.tag)).filter(Boolean).reverse();
-  return lines.length ? '<td style="white-space:nowrap">' + lines.join('') + '</td>' : '<td class="muted">—</td>';
+  const top = setup ? '<div style="margin-bottom:3px">' + setup + '</div>' : '';
+  if (!lines.length) return top ? '<td style="white-space:nowrap">' + top + '<span class="muted">no target</span></td>' : '<td class="muted">—</td>';
+  return '<td style="white-space:nowrap">' + top + lines.join('') + '</td>';
 }
 
 function rsiCell(r) {
@@ -1856,7 +1860,7 @@ async function loadMAPanel() {
   // Video batches (28 Nov 2026). Older ma_panel.json (before the pulse job picks up the new script) has only r.king.
   const KB = (d.king_batches && d.king_batches.length ? d.king_batches : [{ id: '23nov', since: d.king_since || '2026-11-23', video: 'Mon 23 Nov 2026 video' }])
     .map(b => Object.assign({}, b, { tag: b.video.split(' video')[0].replace(/^\w+ /, '').replace(/ \d{4}$/, '') }));
-  let h = '<tr><th>Ticker</th><th>% of SPY</th><th>% of QQQ</th><th>Price</th><th>10 SMA</th><th>20 SMA</th><th>50 SMA</th><th>100 SMA</th><th>200 SMA</th><th>Weekly RSI (14)</th><th>10 vs 20</th><th>Gap to 20 SMA</th><th>His setup</th><th title="' + KB.map(b => b.video.replace(/"/g, '')).join(' | ') + '">His next-leg targets (newest video first)</th></tr>';
+  let h = '<tr><th>Ticker</th><th>% of SPY</th><th>% of QQQ</th><th>Price</th><th>10 SMA</th><th>20 SMA</th><th>50 SMA</th><th>100 SMA</th><th>200 SMA</th><th>Weekly RSI (14)</th><th>10 vs 20</th><th>Gap to 20 SMA</th><th title="' + KB.map(b => b.video.replace(/"/g, '')).join(' | ') + '">His setup &amp; next-leg targets (newest video first)</th></tr>';
   rows.forEach(r => {
     const s = r.sma, bear = s['10'] != null && s['20'] != null && s['10'] < s['20'];
     const gap = s['20'] != null ? r.price - s['20'] : null;
@@ -1867,7 +1871,7 @@ async function loadMAPanel() {
     h += '<tr class="' + (r.is_etf && r.ticker !== 'SMH' ? 'ma-idx' : '') + '"><td>' + r.ticker + '</td><td>' + wS + '</td><td>' + wQ + '</td><td>' + usd(r.price) + '</td>' +
       cell(r.price, s['10']) + cell(r.price, s['20']) + cell(r.price, s['50']) + cell(r.price, s['100']) + cell(r.price, s['200']) + rsiCell(r) +
       '<td><span class="ma-pill ' + (bear ? 'bear' : 'bull') + '">' + (bear ? '10 under 20' : '10 over 20') + '</span></td>' +
-      '<td class="' + (gap >= 0 ? 'ma-up' : 'ma-dn') + '">' + (gap == null ? '--' : (gap >= 0 ? '+' : '−') + '$' + Math.abs(gap).toFixed(2)) + '</td><td>' + setup + '</td>' + kingCell(r, KB) + '</tr>';
+      '<td class="' + (gap >= 0 ? 'ma-up' : 'ma-dn') + '">' + (gap == null ? '--' : (gap >= 0 ? '+' : '−') + '$' + Math.abs(gap).toFixed(2)) + '</td>' + kingCell(r, KB, setup) + '</tr>';
   });
   document.getElementById('maTable').innerHTML = h;
   const age = hoursAgo(d._lastUpdated);
