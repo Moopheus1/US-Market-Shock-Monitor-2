@@ -1824,6 +1824,17 @@ function rsiCell(r) {
   return '<td>' + v.toFixed(0) + dir + tag + '</td>';
 }
 
+// 1 Dec 2026: make the MA table's scroll box tall enough to show every ticker except the last two,
+// so only one or two rows need scrolling. Recomputed on resize because row heights change with width.
+function sizeMATable() {
+  const t = document.getElementById('maTable'), w = t && t.parentElement;
+  if (!t || !w || !t.offsetHeight) return;
+  const tr = t.rows, n = tr.length;
+  if (n < 4) { w.style.maxHeight = 'none'; return; }
+  w.style.maxHeight = (t.offsetHeight - tr[n - 1].offsetHeight - tr[n - 2].offsetHeight + 2) + 'px';
+}
+window.addEventListener('resize', () => { clearTimeout(window._maSz); window._maSz = setTimeout(sizeMATable, 150); });
+
 async function loadMAPanel() {
   let d = null;
   try {
@@ -1874,6 +1885,7 @@ async function loadMAPanel() {
       '<td class="' + (gap >= 0 ? 'ma-up' : 'ma-dn') + '">' + (gap == null ? '--' : (gap >= 0 ? '+' : '−') + '$' + Math.abs(gap).toFixed(2)) + '</td>' + kingCell(r, KB, setup) + '</tr>';
   });
   document.getElementById('maTable').innerHTML = h;
+  sizeMATable();
   const age = hoursAgo(d._lastUpdated);
   document.getElementById('maNote').innerHTML =
     'SMA cells are green when the price is above that average, red when below. Weekly RSI is the 14-week RSI (TradingView\'s default setting) on weekly closes; this week\'s value keeps moving until Friday\'s close, and the number in brackets is last week\'s final reading. 70 or above is tagged overbought, 30 or below oversold. Prices are the latest daily bar from Yahoo (during US hours, today\'s bar is still forming). ' +
