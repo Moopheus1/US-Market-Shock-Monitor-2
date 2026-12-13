@@ -1,5 +1,5 @@
 {
- "_lastUpdated": "2026-12-12T11:52:15Z",
+ "_lastUpdated": "2026-12-13T04:31:57Z",
  "_source": "SqueezeMetrics DIX.csv + Yahoo ^VIX, ^VIX3M daily closes",
  "forward_start": "2026-10-06",
  "rule": {
