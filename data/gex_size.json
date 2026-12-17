@@ -1,28 +1,28 @@
 {
- "_lastUpdated": "2026-12-16T15:25:58Z",
+ "_lastUpdated": "2026-12-17T02:29:37Z",
  "_source": "SqueezeMetrics DIX.csv (free, daily)",
  "latest": {
-  "gex_date": "2026-12-15",
-  "gex": -1169372756.17,
-  "pct_vs_past_year": 0.011904761904761904,
+  "gex_date": "2026-12-16",
+  "gex": -89168669.10999991,
+  "pct_vs_past_year": 0.05555555555555555,
   "band": 0,
   "band_name": "lowest 20%",
   "label": "BIG day likely",
-  "normal_move_pct": 1.212366736359907,
-  "sp500_close": 6893.46,
-  "expected_size": 1.3505344719676011,
-  "expected_move_pct": 1.637343070120911,
-  "expected_move_points": 112.86958960155697,
-  "p_bigger_than_normal": 0.540084388185654
+  "normal_move_pct": 1.2195655164747026,
+  "sp500_close": 6974.08,
+  "expected_size": 1.3499925048637975,
+  "expected_move_pct": 1.6464043064311946,
+  "expected_move_points": 114.82155345395665,
+  "p_bigger_than_normal": 0.5393258426966292
  },
  "bands": [
   {
    "name": "lowest 20%",
    "label": "BIG day likely",
-   "n": 711,
-   "avg_size": 1.3505344719676011,
-   "p_bigger": 0.540084388185654,
-   "p_double": 0.22925457102672292
+   "n": 712,
+   "avg_size": 1.3499925048637975,
+   "p_bigger": 0.5393258426966292,
+   "p_double": 0.22893258426966293
   },
   {
    "name": "20-40%",
@@ -124,10 +124,10 @@
   ],
   "2025-now": [
    {
-    "n": 119,
-    "avg_size": 1.3179587868411682,
-    "p_bigger": 0.4957983193277311,
-    "p_double": 0.24369747899159663
+    "n": 120,
+    "avg_size": 1.3150145794013202,
+    "p_bigger": 0.49166666666666664,
+    "p_double": 0.24166666666666667
    },
    {
     "n": 94,
@@ -155,64 +155,71 @@
    }
   ]
  },
- "test_days": 3676,
+ "test_days": 3677,
  "test_from": "2012-05-02",
- "test_to": "2026-12-15",
+ "test_to": "2026-12-16",
  "recent": [
+  {
+   "session": "2026-12-16",
+   "band": 0,
+   "label": "BIG day likely",
+   "expected": 1.3499925048637975,
+   "actual": 0.9646538940593975
+  },
   {
    "session": "2026-12-15",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 1.0494901005841208
   },
   {
    "session": "2026-12-14",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 0.9577658039887578
   },
   {
    "session": "2026-12-11",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 0.2299953007829055
   },
   {
    "session": "2026-12-10",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 2.580766169341084
   },
   {
    "session": "2026-12-09",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 0.011886756752519458
   },
   {
    "session": "2026-12-08",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 0.3853382752837627
   },
   {
    "session": "2026-12-07",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 0.8471091870126513
   },
   {
    "session": "2026-12-04",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 1.0893377733117033
   },
   {
@@ -247,22 +254,15 @@
    "session": "2026-11-27",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 1.1238480138269218
   },
   {
    "session": "2026-11-25",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3505344719676011,
+   "expected": 1.3499925048637975,
    "actual": 0.1787903285497308
-  },
-  {
-   "session": "2026-11-24",
-   "band": 0,
-   "label": "BIG day likely",
-   "expected": 1.3505344719676011,
-   "actual": 0.34934208950234724
   }
  ]
 }
