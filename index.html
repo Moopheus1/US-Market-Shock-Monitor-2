@@ -549,18 +549,18 @@
   </div>
 
 
-  <!-- BUY/SELL VOLUME PROXY — fully automated, no manual entry. See fetch-breadth.yml.
+  <!-- BUY/SELL VOLUME PROXY — fully automated, no manual entry. See scripts/breadth.py.
        Method: 1-min bars for SPY/QQQ/DIA/IWM classified up/down by close vs prior close.
        This is a bar-direction proxy, NOT tick-level aggressor-side (Lee-Ready) volume -
        that needs paid NBBO quote data. Labeled clearly below so it's never mistaken for it. -->
   <div class="breadth-bar" id="breadthBar">
     <div class="breadth-title-row">
-      <span class="breadth-title">buy/sell volume proxy <span class="breadth-sub">(auto, 1-min bar direction — SPY/QQQ/DIA/IWM, first 4 trading hours — context only, not scored)</span></span>
+      <span class="breadth-title">buy/sell volume proxy <span class="breadth-sub">(auto, 1-min bar direction — SPY/QQQ/DIA/IWM, first 4 trading hours, fake Yahoo volume removed — context only, not scored)</span></span>
       <span class="breadth-status" id="breadthStatus">loading...</span>
     </div>
     <div class="breadth-summary">
       <span class="breadth-ratio" id="breadthRatio">--</span>
-      <span class="breadth-ratio-label">up-volume : down-volume ratio</span>
+      <span class="breadth-ratio-label">buying vs selling volume — above 1 = more buying, below 1 = more selling</span>
     </div>
     <div class="breadth-grid" id="breadthGrid">
       <div class="breadth-item" id="breadth-SPY"><div class="breadth-item-name">S&P 500 (SPY)</div><div class="breadth-item-bar"></div><div class="breadth-item-pct">--</div></div>
@@ -1627,7 +1627,7 @@ async function loadEdgeData() {
 }
 
 // =========================================================
-// BUY/SELL VOLUME PROXY — fully automated, see fetch-breadth.yml
+// BUY/SELL VOLUME PROXY — fully automated, see scripts/breadth.py
 // =========================================================
 const BREADTH_WEIGHT = 10; // same order of magnitude as VIX/MOO - meaningful but not dominant
 let breadthData = null;
@@ -1901,18 +1901,17 @@ async function loadMAPanel() {
 
 async function loadBreadthData() {
   const statusEl = document.getElementById('breadthStatus');
-  // 24 Nov 2026: v2 computes this itself in the 5-min pulse loop (pulse-data branch).
-  // v1's copy (throttled */15 cron) is kept as a fallback; the newer file wins.
-  const got = await Promise.all([
-    'https://raw.githubusercontent.com/Moopheus1/US-Market-Shock-Monitor-2/pulse-data/data/breadth.json',
-    DATA_BASE + 'breadth.json'
-  ].map(u => fetch(u, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null)));
-  const okB = got.filter(d => d && d.symbols && d._lastUpdated);
-  breadthData = okB.length ? okB.reduce((a, b) => (new Date(b._lastUpdated) > new Date(a._lastUpdated) ? b : a)) : null;
+  // v2 computes this itself in the 5-min pulse loop (pulse-data branch).
+  // 17 Dec 2026: v1's copy is no longer used as a fallback. It is full-day rather than first 4 hours
+  // and still counts Yahoo's fake volume bars (it showed 0.51 for 16 Dec; the repaired first-4-hours figure is 0.95).
+  // Files without method >= 2 come from the old unrepaired calculation and are ignored.
+  const raw = await fetch('https://raw.githubusercontent.com/Moopheus1/US-Market-Shock-Monitor-2/pulse-data/data/breadth.json', { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : null).catch(() => null);
+  breadthData = raw && raw.symbols && raw._lastUpdated && raw.method >= 2 ? raw : null;
 
-  if (!breadthData || !breadthData.symbols) {
-    statusEl.textContent = 'unavailable — data/breadth.json missing. Check the "Fetch Buy/Sell Volume Proxy" workflow in Actions.';
-    statusEl.className = 'breadth-status error';
+  if (!breadthData) {
+    statusEl.textContent = raw && raw.symbols ? 'no checked reading yet — the next one comes after the US open' : "unavailable — couldn't load the volume file";
+    statusEl.className = 'breadth-status' + (raw && raw.symbols ? '' : ' error');
     document.getElementById('breadthRatio').textContent = '--';
     return;
   }
@@ -1920,17 +1919,23 @@ async function loadBreadthData() {
   const age = hoursAgo(breadthData._lastUpdated);
   const ageTxt = age < (1/60) ? 'just now' : age < 1 ? Math.round(age * 60) + 'm ago' : Math.round(age) + 'h ago';
   const staleSession = !breadthIsTodaysSession(breadthData);
-  statusEl.textContent = (staleSession ? "previous session's data — not scored until today's open · " : '') + 'updated ' + ageTxt + (breadthData._failedSymbols && breadthData._failedSymbols.length ? ' · ' + breadthData._failedSymbols.length + ' symbol(s) failed' : '');
-  statusEl.className = 'breadth-status ' + (age < 1 && !staleSession ? 'live' : 'error');
+  const left = (breadthData._unverifiedSymbols || []).concat(breadthData._failedSymbols || []);
+  statusEl.textContent = (staleSession ? "previous session's data · " : '') + 'updated ' + ageTxt +
+    (left.length ? ' · ' + left.join(', ') + " left out (failed the volume check)" : '');
+  statusEl.className = 'breadth-status ' + (age < 1 && !staleSession && !left.length ? 'live' : 'error');
 
   const ratio = breadthData.upDownRatio;
   const ratioEl = document.getElementById('breadthRatio');
-  ratioEl.textContent = ratio !== null ? ratio.toFixed(2) : '--';
-  ratioEl.style.color = ratio > 1.5 ? 'var(--green)' : ratio < 0.667 ? 'var(--red)' : 'var(--text-primary)'; // 60/40 split; inside that is noise
+  ratioEl.textContent = ratio != null ? ratio.toFixed(2) : '--';
+  ratioEl.style.color = ratio == null ? 'var(--text-muted)' : ratio > 1.5 ? 'var(--green)' : ratio < 0.667 ? 'var(--red)' : 'var(--text-primary)'; // 60/40 split; inside that is noise
 
+  document.querySelectorAll('#breadthGrid .breadth-item').forEach(el => { // clear first, so a ticker that drops out shows "--"
+    el.querySelector('.breadth-item-bar').innerHTML = '';
+    const p = el.querySelector('.breadth-item-pct'); p.textContent = '--'; p.style.color = 'var(--text-muted)';
+  });
   Object.entries(breadthData.symbols).forEach(([ticker, d]) => {
     const el = document.getElementById('breadth-' + ticker);
-    if (!el) return;
+    if (!el || !d.verified) return;
     const total = d.upVolume + d.downVolume;
     const upPct = total > 0 ? (d.upVolume / total) * 100 : 50;
     el.querySelector('.breadth-item-bar').innerHTML =

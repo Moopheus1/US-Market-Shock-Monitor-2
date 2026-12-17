@@ -68,5 +68,6 @@ A scheduled task logs big ($100k+) SPY/QQQ options flow from the Rallies connect
 5. **Bias text rewritten** to say what the score measures (overnight move, likely close colour) instead of trading instructions the backtest doesn't support.
 6. **NAAIM removed.** Free NAAIM data has been delayed 3 months since 1 Aug 2026.
 7. **Volume-proxy colours:** 40–60% up-volume shown neutral (noise band), not red/green.
+8. **Fake Yahoo volume repaired (17 Dec 2026).** Yahoo sometimes adds the whole day's earlier volume onto a single 1-min bar, so v1 showed 0.51 for 16 Dec when the real first-4-hours figure was about 0.95. `scripts/breadth.py` subtracts it back out, then checks each ticker against its real day volume (65–110%). A ticker that fails shows "--"; the headline shows "--" unless SPY and QQQ both pass. v1's file is no longer used as a fallback. v1 itself is unchanged.
 
 Not changed on purpose: the score formula and weights. Inputs are raw % changes (not individually scaled as v1's text claimed), so VIX carries more weight than its nominal 15. Changing that would change the score being tested.
