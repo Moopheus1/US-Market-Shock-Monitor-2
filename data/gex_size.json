@@ -1,28 +1,28 @@
 {
- "_lastUpdated": "2026-12-17T16:38:46Z",
+ "_lastUpdated": "2026-12-18T01:29:57Z",
  "_source": "SqueezeMetrics DIX.csv (free, daily)",
  "latest": {
-  "gex_date": "2026-12-16",
-  "gex": -89168669.10999991,
-  "pct_vs_past_year": 0.05555555555555555,
-  "band": 0,
-  "band_name": "lowest 20%",
-  "label": "BIG day likely",
-  "normal_move_pct": 1.2195655164747026,
-  "sp500_close": 6974.08,
-  "expected_size": 1.3499925048637975,
-  "expected_move_pct": 1.6464043064311946,
-  "expected_move_points": 114.82155345395665,
-  "p_bigger_than_normal": 0.5393258426966292
+  "gex_date": "2026-12-17",
+  "gex": 3146818174.3900023,
+  "pct_vs_past_year": 0.25793650793650796,
+  "band": 1,
+  "band_name": "20-40%",
+  "label": "Somewhat bigger than normal",
+  "normal_move_pct": 1.3675876733269887,
+  "sp500_close": 7196.6,
+  "expected_size": 1.2104775517516622,
+  "expected_move_pct": 1.6554341786146052,
+  "expected_move_points": 119.1349760981787,
+  "p_bigger_than_normal": 0.4713375796178344
  },
  "bands": [
   {
    "name": "lowest 20%",
    "label": "BIG day likely",
-   "n": 712,
-   "avg_size": 1.3499925048637975,
-   "p_bigger": 0.5393258426966292,
-   "p_double": 0.22893258426966293
+   "n": 713,
+   "avg_size": 1.3517684430609949,
+   "p_bigger": 0.5399719495091164,
+   "p_double": 0.2300140252454418
   },
   {
    "name": "20-40%",
@@ -124,10 +124,10 @@
   ],
   "2025-now": [
    {
-    "n": 120,
-    "avg_size": 1.3150145794013202,
-    "p_bigger": 0.49166666666666664,
-    "p_double": 0.24166666666666667
+    "n": 121,
+    "avg_size": 1.3257684790712732,
+    "p_bigger": 0.49586776859504134,
+    "p_double": 0.24793388429752067
    },
    {
     "n": 94,
@@ -155,71 +155,78 @@
    }
   ]
  },
- "test_days": 3677,
+ "test_days": 3678,
  "test_from": "2012-05-02",
- "test_to": "2026-12-16",
+ "test_to": "2026-12-17",
  "recent": [
+  {
+   "session": "2026-12-17",
+   "band": 0,
+   "label": "BIG day likely",
+   "expected": 1.3517684430609949,
+   "actual": 2.6162364394656294
+  },
   {
    "session": "2026-12-16",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 0.9646538940593975
   },
   {
    "session": "2026-12-15",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 1.0494901005841208
   },
   {
    "session": "2026-12-14",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 0.9577658039887578
   },
   {
    "session": "2026-12-11",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 0.2299953007829055
   },
   {
    "session": "2026-12-10",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 2.580766169341084
   },
   {
    "session": "2026-12-09",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 0.011886756752519458
   },
   {
    "session": "2026-12-08",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 0.3853382752837627
   },
   {
    "session": "2026-12-07",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 0.8471091870126513
   },
   {
    "session": "2026-12-04",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 1.0893377733117033
   },
   {
@@ -254,15 +261,8 @@
    "session": "2026-11-27",
    "band": 0,
    "label": "BIG day likely",
-   "expected": 1.3499925048637975,
+   "expected": 1.3517684430609949,
    "actual": 1.1238480138269218
-  },
-  {
-   "session": "2026-11-25",
-   "band": 0,
-   "label": "BIG day likely",
-   "expected": 1.3499925048637975,
-   "actual": 0.1787903285497308
   }
  ]
 }
