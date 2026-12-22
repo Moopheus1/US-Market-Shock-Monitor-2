@@ -1,19 +1,19 @@
 {
- "_lastUpdated": "2026-12-21T17:56:35Z",
+ "_lastUpdated": "2026-12-22T03:21:04Z",
  "_source": "SqueezeMetrics DIX.csv (free, daily)",
  "latest": {
-  "gex_date": "2026-12-18",
-  "gex": 8507747695.580004,
-  "pct_vs_past_year": 0.9047619047619048,
-  "band": 4,
-  "band_name": "highest 20%",
-  "label": "QUIET day likely",
-  "normal_move_pct": 1.3394449559672787,
-  "sp500_close": 7301.33,
-  "expected_size": 0.8417198749842207,
-  "expected_move_pct": 1.127437440885023,
-  "expected_move_points": 82.31792810257045,
-  "p_bigger_than_normal": 0.29959514170040485
+  "gex_date": "2026-12-21",
+  "gex": 5066471952.899999,
+  "pct_vs_past_year": 0.45634920634920634,
+  "band": 2,
+  "band_name": "middle",
+  "label": "Normal-sized day",
+  "normal_move_pct": 1.1872450480187768,
+  "sp500_close": 7349.16,
+  "expected_size": 1.0398365685217297,
+  "expected_move_pct": 1.234540816726261,
+  "expected_move_points": 90.72837988651969,
+  "p_bigger_than_normal": 0.39823008849557523
  },
  "bands": [
   {
@@ -51,10 +51,10 @@
   {
    "name": "highest 20%",
    "label": "QUIET day likely",
-   "n": 988,
-   "avg_size": 0.8417198749842207,
-   "p_bigger": 0.29959514170040485,
-   "p_double": 0.07894736842105263
+   "n": 989,
+   "avg_size": 0.8413633056714955,
+   "p_bigger": 0.2992922143579373,
+   "p_double": 0.0788675429726997
   }
  ],
  "by_period": {
@@ -148,17 +148,24 @@
     "p_double": 0.05263157894736842
    },
    {
-    "n": 112,
-    "avg_size": 0.8755925236722976,
-    "p_bigger": 0.3482142857142857,
-    "p_double": 0.07142857142857142
+    "n": 113,
+    "avg_size": 0.8721719953627997,
+    "p_bigger": 0.34513274336283184,
+    "p_double": 0.07079646017699115
    }
   ]
  },
- "test_days": 3679,
+ "test_days": 3680,
  "test_from": "2012-05-02",
- "test_to": "2026-12-18",
+ "test_to": "2026-12-21",
  "recent": [
+  {
+   "session": "2026-12-21",
+   "band": 4,
+   "label": "QUIET day likely",
+   "expected": 0.8413633056714955,
+   "actual": 0.4890728246990249
+  },
   {
    "session": "2026-12-18",
    "band": 1,
@@ -256,13 +263,6 @@
    "label": "Somewhat bigger than normal",
    "expected": 1.2102448608757492,
    "actual": 0.5673583574180309
-  },
-  {
-   "session": "2026-11-30",
-   "band": 1,
-   "label": "Somewhat bigger than normal",
-   "expected": 1.2102448608757492,
-   "actual": 0.43573459066588394
   }
  ]
 }
