@@ -1,19 +1,19 @@
 {
- "_lastUpdated": "2026-12-29T20:48:36Z",
+ "_lastUpdated": "2026-12-30T02:43:46Z",
  "_source": "SqueezeMetrics DIX.csv (free, daily)",
  "latest": {
-  "gex_date": "2026-12-28",
-  "gex": 4660289415.2599945,
-  "pct_vs_past_year": 0.40476190476190477,
-  "band": 2,
-  "band_name": "middle",
-  "label": "Normal-sized day",
-  "normal_move_pct": 0.939329642388092,
-  "sp500_close": 7418.97,
-  "expected_size": 1.0375363121621257,
-  "expected_move_pct": 0.9745886130679093,
-  "expected_move_points": 72.30443682692427,
-  "p_bigger_than_normal": 0.39705882352941174
+  "gex_date": "2026-12-29",
+  "gex": 4038831325.3000007,
+  "pct_vs_past_year": 0.3253968253968254,
+  "band": 1,
+  "band_name": "20-40%",
+  "label": "Somewhat bigger than normal",
+  "normal_move_pct": 0.9241951993584435,
+  "sp500_close": 7393.4,
+  "expected_size": 1.2096710539226903,
+  "expected_move_pct": 1.1179721808382193,
+  "expected_move_points": 82.65615521809289,
+  "p_bigger_than_normal": 0.4714285714285714
  },
  "bands": [
   {
@@ -35,10 +35,10 @@
   {
    "name": "middle",
    "label": "Normal-sized day",
-   "n": 680,
-   "avg_size": 1.0375363121621257,
-   "p_bigger": 0.39705882352941174,
-   "p_double": 0.13970588235294118
+   "n": 681,
+   "avg_size": 1.0365515570156332,
+   "p_bigger": 0.3964757709251101,
+   "p_double": 0.1395007342143906
   },
   {
    "name": "60-80%",
@@ -136,10 +136,10 @@
     "p_double": 0.13541666666666666
    },
    {
-    "n": 90,
-    "avg_size": 1.1269837886946281,
-    "p_bigger": 0.4444444444444444,
-    "p_double": 0.14444444444444443
+    "n": 91,
+    "avg_size": 1.1186314180210684,
+    "p_bigger": 0.43956043956043955,
+    "p_double": 0.14285714285714285
    },
    {
     "n": 77,
@@ -155,15 +155,22 @@
    }
   ]
  },
- "test_days": 3684,
+ "test_days": 3685,
  "test_from": "2012-05-02",
- "test_to": "2026-12-28",
+ "test_to": "2026-12-29",
  "recent": [
+  {
+   "session": "2026-12-29",
+   "band": 2,
+   "label": "Normal-sized day",
+   "expected": 1.0365515570156332,
+   "actual": 0.36691805740068895
+  },
   {
    "session": "2026-12-28",
    "band": 2,
    "label": "Normal-sized day",
-   "expected": 1.0375363121621257,
+   "expected": 1.0365515570156332,
    "actual": 0.15917679997637652
   },
   {
@@ -184,7 +191,7 @@
    "session": "2026-12-22",
    "band": 2,
    "label": "Normal-sized day",
-   "expected": 1.0375363121621257,
+   "expected": 1.0365515570156332,
    "actual": 0.35632201253649626
   },
   {
@@ -256,13 +263,6 @@
    "label": "BIG day likely",
    "expected": 1.3517684430609949,
    "actual": 0.3853382752837627
-  },
-  {
-   "session": "2026-12-07",
-   "band": 0,
-   "label": "BIG day likely",
-   "expected": 1.3517684430609949,
-   "actual": 0.8471091870126513
   }
  ]
 }
